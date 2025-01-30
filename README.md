@@ -1,4 +1,4 @@
-# おめシスAR
+# levolcengins
 おめがシスターズのARが体験できます。
 
-ARはこちら: https://omegasisters.github.io/OmesisAR/index.html
+ARはこちら: https://omegasisters.github.io/levolcengins/index.html
